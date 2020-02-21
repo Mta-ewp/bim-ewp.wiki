@@ -1,0 +1,3 @@
+Revit-Inhalte (Vorlagen und Familien), die mit der jährlichen Version verknüpft sind, werden standardmässig mit dem Programm installiert (unter C:\ProgramData\Autodesk\RVT ##### Pfad). Es gibt jedoch einige Fälle, in denen es erforderlich ist, den Inhalt manuell herunterzuladen.
+
+> [Revit-Inhalte und Familienbibliotheken](https://knowledge.autodesk.com/de/support/revit-products/troubleshooting/caas/sfdcarticles/sfdcarticles/DEU/Where-to-find-Revit-Content-Libraries-to-download.html)
